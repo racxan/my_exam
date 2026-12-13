@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Changed line directly from master
+=======
+Changed line from conflict-branch
+>>>>>>> B-branch
