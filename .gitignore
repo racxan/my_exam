@@ -1,0 +1,6 @@
+# ignore all .log files
+*.log
+# ignore the entire build folder
+build/
+# ignore a specific file by name
+secrets.txt
